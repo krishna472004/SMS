@@ -1,0 +1,84 @@
+# -----------------------------
+# Global ignores
+# -----------------------------
+.DS_Store
+Thumbs.db
+*.log
+*.env
+*.iml
+.idea/
+.vscode/
+node_modules/
+dist/
+build/
+target/
+out/
+tmp/
+*.class
+*.jar
+*.war
+*.ear
+
+# -----------------------------
+# Java / Spring Boot backend
+# -----------------------------
+backend/target/
+backend/.classpath
+backend/.project
+backend/.settings/
+backend/logs/
+backend/*.iml
+backend/.mvn/
+backend/mvnw
+backend/mvnw.cmd
+
+# -----------------------------
+# React frontend
+# -----------------------------
+frontend/node_modules/
+frontend/build/
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+frontend/.parcel-cache/
+frontend/.next/
+frontend/.turbo/
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/pnpm-debug.log*
+
+# -----------------------------
+# OS-specific files
+# -----------------------------
+ehthumbs.db
+Icon?
+Desktop.ini
+
+# -----------------------------
+# IntelliJ / Eclipse / VSCode
+# -----------------------------
+*.iml
+*.ipr
+*.iws
+.idea/
+.project
+.classpath
+.c9/
+.settings/
+.vscode/
+
+# -----------------------------
+# Logs and temp files
+# -----------------------------
+logs/
+*.log
+*.tmp
+*.bak
+
+# -----------------------------
+# Environment files
+# -----------------------------
+*.env
+.env.local
